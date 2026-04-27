@@ -5,7 +5,20 @@
 No setup. No config. No headaches. Just drop `graphify_auto.py` into any project and watch your code transform into an interactive knowledge graph.
 
 ```bash
+# Quick check (CI/CD)
+python graphify_auto.py --depth quick
+ 
+# Daily development (default)
 python graphify_auto.py
+ 
+# Code review
+python graphify_auto.py --depth deep
+ 
+# Architecture audit - COMPLETE ANALYSIS
+python graphify_auto.py --depth full
+ 
+# Help
+python graphify_auto.py --help
 ```
 
 That's it. Seriously.
